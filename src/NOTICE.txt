@@ -1,0 +1,7 @@
+Onyx Gold adapts Nightseed OLED by Stefan Borisov (MIT).
+https://github.com/Xtenso/qbittorrent-theme
+Changes include flat controls, a gold palette, new typography and replacement icons.
+UI glyphs inherited from Nightseed include modified Google Material Icons (Apache 2.0).
+https://fonts.google.com/icons
+Font Awesome Free 6.7.2 icons by Fonticons, Inc. are recolored and padded (CC BY 4.0).
+https://fontawesome.com/ | https://creativecommons.org/licenses/by/4.0/
