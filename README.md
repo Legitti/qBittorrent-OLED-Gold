@@ -8,7 +8,7 @@ A flat OLED theme for qBittorrent Desktop with true black backgrounds, gold acce
 
 ## Install
 
-1. Download the [full ZIP](https://github.com/Legitti/qbittorrent-onyx-gold/releases/latest/download/Onyx-Gold-Comfortaa.zip) and extract it, or get the [theme alone](https://github.com/Legitti/qbittorrent-onyx-gold/releases/latest/download/Onyx-Gold-Comfortaa.qbtheme) and skip step 2.
+1. Download the [full ZIP](https://raw.githubusercontent.com/Legitti/qbittorrent-onyx-gold/v1.0.0/dist/Onyx-Gold-Comfortaa.zip) and extract it, or get the [theme alone](https://raw.githubusercontent.com/Legitti/qbittorrent-onyx-gold/v1.0.0/Onyx-Gold-Comfortaa.qbtheme) and skip step 2.
 2. Open **Comfortaa.ttf** and choose **Install**. Skip this step if Comfortaa is already installed or you prefer a fallback font.
 3. Save **Onyx-Gold-Comfortaa.qbtheme** somewhere permanent.
 4. In qBittorrent, open **Tools → Options → Behavior** and enable **Use custom UI Theme**.
