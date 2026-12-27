@@ -1,6 +1,6 @@
 /* Onyx Gold Flat OLED — adapted from Nightseed OLED */
 * {
-    font-family: "Comfortaa", "Inter", "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", "Helvetica Neue", "Cantarell", "Noto Sans", sans-serif;
+    font-family: "Quicksand", "Inter", "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", "Helvetica Neue", "Cantarell", "Noto Sans", sans-serif;
     font-size: 10pt;
     outline: none;
 }
@@ -1549,3 +1549,10 @@ TransferListFiltersWidget QCheckBox:disabled, PropertiesWidget > QPushButton:dis
     color: #6B6B75;
 }
 QLineEdit, QTextEdit, QPlainTextEdit { placeholder-text-color: #6B6B75; }
+
+/* Section headings, column headings and navigation titles */
+QTabBar, QHeaderView, QGroupBox, QDockWidget,
+TransferListFiltersWidget QCheckBox, PropertiesWidget > QPushButton,
+QWizardPage QLabel#titleLabel {
+    font-family: "Comfortaa", "Quicksand", "Segoe UI", "Noto Sans", sans-serif;
+}
