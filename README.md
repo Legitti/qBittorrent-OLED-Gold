@@ -2,8 +2,6 @@
 
 A flat OLED theme for qBittorrent Desktop with true black backgrounds, gold accents (`#F9B420`), Comfortaa headings, Quicksand body text and 88 Font Awesome icons.
 
-Primary text uses `#ECECF0`, secondary labels use `#A1A1AB`, and muted text uses `#6B6B75`.
-
 ![Qt preview of the toolbar, tabs and progress indicator](Controls.png)
 
 *Preview rendered in Qt. Testing in qBittorrent is still pending.*
